@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_ec00b3c55fe163d5e215ded6e6786720 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_ec00b3c55fe163d5e215ded6e6786720" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_ec00b3c55fe163d5e215ded6e6786720 = L.map(
+                "map_ec00b3c55fe163d5e215ded6e6786720",
+                {
+                    center: [39.5, -8.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 6,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0b1f2822f2477ba83dc43930b51c57fc = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"http://cartodb.com/attributions\"\u003eCartoDB\u003c/a\u003e, CartoDB \u003ca href =\"http://cartodb.com/attributions\"\u003eattributions\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var marker_396cedc92553b0e4eec2aa17f0445b25 = L.marker(
+                [38.75, -9.23],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_b8f4e386b2244375be9270c132e2fd9c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_396cedc92553b0e4eec2aa17f0445b25.setIcon(icon_b8f4e386b2244375be9270c132e2fd9c);
+        
+    
+        var popup_2645da3d86a0510f8dad9aac30f97857 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_96dfe6df36be0578b0fb03e7cd6f63eb = $(`<div id="html_96dfe6df36be0578b0fb03e7cd6f63eb" style="width: 100.0%; height: 100.0%;"><b>Amadora</b> – <i>Lisboa</i><br>Preço de venda: €4200–5000/m²<br>Terreno: €700–1000/m² edificável<br>Construção: €2300–2700/m²</div>`)[0];
+            popup_2645da3d86a0510f8dad9aac30f97857.setContent(html_96dfe6df36be0578b0fb03e7cd6f63eb);
+        
+
+        marker_396cedc92553b0e4eec2aa17f0445b25.bindPopup(popup_2645da3d86a0510f8dad9aac30f97857)
+        ;
+
+        
+    
+    
+            marker_396cedc92553b0e4eec2aa17f0445b25.bindTooltip(
+                `<div>
+                     Amadora
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_66cba92dd2de3cf7c6bff14bc3896faa = L.marker(
+                [38.8, -9.18],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_c76a82eeeb1595f598bd23f4ed950c99 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_66cba92dd2de3cf7c6bff14bc3896faa.setIcon(icon_c76a82eeeb1595f598bd23f4ed950c99);
+        
+    
+        var popup_e3d54840dfd62d0d9486c5ede81b92b0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_60794f64f22c447b704d9d1ab957fb9b = $(`<div id="html_60794f64f22c447b704d9d1ab957fb9b" style="width: 100.0%; height: 100.0%;"><b>Odivelas</b> – <i>Lisboa</i><br>Preço de venda: €4400–5200/m²<br>Terreno: €800–1100/m² edificável<br>Construção: €2300–2700/m²</div>`)[0];
+            popup_e3d54840dfd62d0d9486c5ede81b92b0.setContent(html_60794f64f22c447b704d9d1ab957fb9b);
+        
+
+        marker_66cba92dd2de3cf7c6bff14bc3896faa.bindPopup(popup_e3d54840dfd62d0d9486c5ede81b92b0)
+        ;
+
+        
+    
+    
+            marker_66cba92dd2de3cf7c6bff14bc3896faa.bindTooltip(
+                `<div>
+                     Odivelas
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6245ff150808f1dd2230fb9b0280080a = L.marker(
+                [38.7, -9.3],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_806b99526117e7e184efb92ef6900b3f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_6245ff150808f1dd2230fb9b0280080a.setIcon(icon_806b99526117e7e184efb92ef6900b3f);
+        
+    
+        var popup_4c6f57a74135abf35d83b35cebc698d9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7f44d60d9518d6536e9651913ba58f90 = $(`<div id="html_7f44d60d9518d6536e9651913ba58f90" style="width: 100.0%; height: 100.0%;"><b>Oeiras</b> – <i>Lisboa</i><br>Preço de venda: €5000–5800/m²<br>Terreno: €1000–1400/m² edificável<br>Construção: €2400–2900/m²</div>`)[0];
+            popup_4c6f57a74135abf35d83b35cebc698d9.setContent(html_7f44d60d9518d6536e9651913ba58f90);
+        
+
+        marker_6245ff150808f1dd2230fb9b0280080a.bindPopup(popup_4c6f57a74135abf35d83b35cebc698d9)
+        ;
+
+        
+    
+    
+            marker_6245ff150808f1dd2230fb9b0280080a.bindTooltip(
+                `<div>
+                     Oeiras
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f994b9d69ff3f9a9f3f2b61d81065d7b = L.marker(
+                [38.95, -8.99],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_917de23e9739360e6a110907f8e19d79 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_f994b9d69ff3f9a9f3f2b61d81065d7b.setIcon(icon_917de23e9739360e6a110907f8e19d79);
+        
+    
+        var popup_3d75e774d8a1339ffe339eed705de10a = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4c634f805e10689f7f4bcc4e7d902165 = $(`<div id="html_4c634f805e10689f7f4bcc4e7d902165" style="width: 100.0%; height: 100.0%;"><b>Vila Franca de Xira</b> – <i>Lisboa</i><br>Preço de venda: €3600–4200/m²<br>Terreno: €300–600/m² edificável<br>Construção: €2200–2600/m²</div>`)[0];
+            popup_3d75e774d8a1339ffe339eed705de10a.setContent(html_4c634f805e10689f7f4bcc4e7d902165);
+        
+
+        marker_f994b9d69ff3f9a9f3f2b61d81065d7b.bindPopup(popup_3d75e774d8a1339ffe339eed705de10a)
+        ;
+
+        
+    
+    
+            marker_f994b9d69ff3f9a9f3f2b61d81065d7b.bindTooltip(
+                `<div>
+                     Vila Franca de Xira
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_bd3e6d9cee8edfc4f24491745004548e = L.marker(
+                [41.18, -8.69],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_2fdd2411dec44f27a3b35da84af38ebf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_bd3e6d9cee8edfc4f24491745004548e.setIcon(icon_2fdd2411dec44f27a3b35da84af38ebf);
+        
+    
+        var popup_9ffaca0e1ab82895d624d2d38cbad802 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_a2c18c8a7ead5467dc57042d126f6a9c = $(`<div id="html_a2c18c8a7ead5467dc57042d126f6a9c" style="width: 100.0%; height: 100.0%;"><b>Matosinhos</b> – <i>Porto</i><br>Preço de venda: €3700–4200/m²<br>Terreno: €700–900/m² edificável<br>Construção: €2200–2600/m²</div>`)[0];
+            popup_9ffaca0e1ab82895d624d2d38cbad802.setContent(html_a2c18c8a7ead5467dc57042d126f6a9c);
+        
+
+        marker_bd3e6d9cee8edfc4f24491745004548e.bindPopup(popup_9ffaca0e1ab82895d624d2d38cbad802)
+        ;
+
+        
+    
+    
+            marker_bd3e6d9cee8edfc4f24491745004548e.bindTooltip(
+                `<div>
+                     Matosinhos
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_924ded3755e053c00745017142c9477f = L.marker(
+                [41.13, -8.61],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_9eb47068798d45ba7ac74809c49d9de0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_924ded3755e053c00745017142c9477f.setIcon(icon_9eb47068798d45ba7ac74809c49d9de0);
+        
+    
+        var popup_0b286eca20a43006b3541be39edef282 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b4e0a195480dfd5dd2aadf67fd57780e = $(`<div id="html_b4e0a195480dfd5dd2aadf67fd57780e" style="width: 100.0%; height: 100.0%;"><b>Vila Nova de Gaia</b> – <i>Porto</i><br>Preço de venda: €3400–4000/m²<br>Terreno: €500–800/m² edificável<br>Construção: €2200–2600/m²</div>`)[0];
+            popup_0b286eca20a43006b3541be39edef282.setContent(html_b4e0a195480dfd5dd2aadf67fd57780e);
+        
+
+        marker_924ded3755e053c00745017142c9477f.bindPopup(popup_0b286eca20a43006b3541be39edef282)
+        ;
+
+        
+    
+    
+            marker_924ded3755e053c00745017142c9477f.bindTooltip(
+                `<div>
+                     Vila Nova de Gaia
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cbd8ee52f03d423a52afa3df04bc6751 = L.marker(
+                [41.55, -8.42],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_6a13c9c53a30fcef358615c357564941 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_cbd8ee52f03d423a52afa3df04bc6751.setIcon(icon_6a13c9c53a30fcef358615c357564941);
+        
+    
+        var popup_8f9beb652c2becd8a4b1d721f5e531ea = L.popup({"maxWidth": "100%"});
+
+        
+            var html_5b4b15b5b9ff5ea7169ac206014db02f = $(`<div id="html_5b4b15b5b9ff5ea7169ac206014db02f" style="width: 100.0%; height: 100.0%;"><b>Braga</b> – <i>Norte</i><br>Preço de venda: €3000–3600/m²<br>Terreno: €250–600/m² edificável<br>Construção: €2100–2500/m²</div>`)[0];
+            popup_8f9beb652c2becd8a4b1d721f5e531ea.setContent(html_5b4b15b5b9ff5ea7169ac206014db02f);
+        
+
+        marker_cbd8ee52f03d423a52afa3df04bc6751.bindPopup(popup_8f9beb652c2becd8a4b1d721f5e531ea)
+        ;
+
+        
+    
+    
+            marker_cbd8ee52f03d423a52afa3df04bc6751.bindTooltip(
+                `<div>
+                     Braga
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4109eea9216546c647b3f66a269ef30a = L.marker(
+                [40.64, -8.65],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_4b50b549a869faff7a5f6bad566ab9e2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_4109eea9216546c647b3f66a269ef30a.setIcon(icon_4b50b549a869faff7a5f6bad566ab9e2);
+        
+    
+        var popup_97ac3ed2c6e52d984731a119c7254aa7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_3e66f879681827c91180c85b2d1111af = $(`<div id="html_3e66f879681827c91180c85b2d1111af" style="width: 100.0%; height: 100.0%;"><b>Aveiro</b> – <i>Centro Litoral</i><br>Preço de venda: €2800–3400/m²<br>Terreno: €250–600/m² edificável<br>Construção: €2100–2500/m²</div>`)[0];
+            popup_97ac3ed2c6e52d984731a119c7254aa7.setContent(html_3e66f879681827c91180c85b2d1111af);
+        
+
+        marker_4109eea9216546c647b3f66a269ef30a.bindPopup(popup_97ac3ed2c6e52d984731a119c7254aa7)
+        ;
+
+        
+    
+    
+            marker_4109eea9216546c647b3f66a269ef30a.bindTooltip(
+                `<div>
+                     Aveiro
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_366977a232be5c1e0df658283f1c62ff = L.marker(
+                [40.15, -8.86],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_e75d678a952efcf25433b61640a6dd0b = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_366977a232be5c1e0df658283f1c62ff.setIcon(icon_e75d678a952efcf25433b61640a6dd0b);
+        
+    
+        var popup_f4539a2e095ded00ee47927d87d5c25b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_e5fa59da5d060c1e6b4107136fa4c8e1 = $(`<div id="html_e5fa59da5d060c1e6b4107136fa4c8e1" style="width: 100.0%; height: 100.0%;"><b>Figueira da Foz</b> – <i>Centro Litoral</i><br>Preço de venda: €2300–2800/m²<br>Terreno: €150–450/m² edificável<br>Construção: €2000–2400/m²</div>`)[0];
+            popup_f4539a2e095ded00ee47927d87d5c25b.setContent(html_e5fa59da5d060c1e6b4107136fa4c8e1);
+        
+
+        marker_366977a232be5c1e0df658283f1c62ff.bindPopup(popup_f4539a2e095ded00ee47927d87d5c25b)
+        ;
+
+        
+    
+    
+            marker_366977a232be5c1e0df658283f1c62ff.bindTooltip(
+                `<div>
+                     Figueira da Foz
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b9138bc5d4fd4bd1e953de9a75539854 = L.marker(
+                [39.6, -9.07],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_28a9bc604d41c6ad7e2203bc07feedd9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_b9138bc5d4fd4bd1e953de9a75539854.setIcon(icon_28a9bc604d41c6ad7e2203bc07feedd9);
+        
+    
+        var popup_87b3868aa33adbb2481eb2391cb12234 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d1ce2b68cbe78ff645391e7ff154ea87 = $(`<div id="html_d1ce2b68cbe78ff645391e7ff154ea87" style="width: 100.0%; height: 100.0%;"><b>Nazaré</b> – <i>Centro Litoral</i><br>Preço de venda: €2400–3000/m²<br>Terreno: €200–500/m² edificável<br>Construção: €2000–2400/m²</div>`)[0];
+            popup_87b3868aa33adbb2481eb2391cb12234.setContent(html_d1ce2b68cbe78ff645391e7ff154ea87);
+        
+
+        marker_b9138bc5d4fd4bd1e953de9a75539854.bindPopup(popup_87b3868aa33adbb2481eb2391cb12234)
+        ;
+
+        
+    
+    
+            marker_b9138bc5d4fd4bd1e953de9a75539854.bindTooltip(
+                `<div>
+                     Nazaré
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4b9ccf3fe5794c789678578c5cce7efd = L.marker(
+                [37.02, -7.93],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_db9f277141f56f77db94d2c2f9b960f1 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_4b9ccf3fe5794c789678578c5cce7efd.setIcon(icon_db9f277141f56f77db94d2c2f9b960f1);
+        
+    
+        var popup_4b18a98ef0b071d98fc47a0709f09df9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_323d8165646148ed89a2c0aa8b12eb9d = $(`<div id="html_323d8165646148ed89a2c0aa8b12eb9d" style="width: 100.0%; height: 100.0%;"><b>Faro</b> – <i>Sul</i><br>Preço de venda: €3200–3800/m²<br>Terreno: €300–700/m² edificável<br>Construção: €2200–2700/m²</div>`)[0];
+            popup_4b18a98ef0b071d98fc47a0709f09df9.setContent(html_323d8165646148ed89a2c0aa8b12eb9d);
+        
+
+        marker_4b9ccf3fe5794c789678578c5cce7efd.bindPopup(popup_4b18a98ef0b071d98fc47a0709f09df9)
+        ;
+
+        
+    
+    
+            marker_4b9ccf3fe5794c789678578c5cce7efd.bindTooltip(
+                `<div>
+                     Faro
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_21f933771e841b1a6eaded28f9056f89 = L.marker(
+                [32.65, -16.91],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_b36c20b7b2690e3a7fea30b14cb66197 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_21f933771e841b1a6eaded28f9056f89.setIcon(icon_b36c20b7b2690e3a7fea30b14cb66197);
+        
+    
+        var popup_6bfeed3f848cc3024a021307a796e991 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ce33a08f0cd9d26f2ac904357beab587 = $(`<div id="html_ce33a08f0cd9d26f2ac904357beab587" style="width: 100.0%; height: 100.0%;"><b>Funchal</b> – <i>Ilhas</i><br>Preço de venda: €3000–3600/m²<br>Terreno: €350–800/m² edificável<br>Construção: €2300–2800/m²</div>`)[0];
+            popup_6bfeed3f848cc3024a021307a796e991.setContent(html_ce33a08f0cd9d26f2ac904357beab587);
+        
+
+        marker_21f933771e841b1a6eaded28f9056f89.bindPopup(popup_6bfeed3f848cc3024a021307a796e991)
+        ;
+
+        
+    
+    
+            marker_21f933771e841b1a6eaded28f9056f89.bindTooltip(
+                `<div>
+                     Funchal
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_982521efcc808ec208f10c0849a8cb10 = L.marker(
+                [39.24, -8.68],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_5c924297a26565bace8d683f0f3a5933 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_982521efcc808ec208f10c0849a8cb10.setIcon(icon_5c924297a26565bace8d683f0f3a5933);
+        
+    
+        var popup_96fa7753c7d214a8a8be1de5ccf85cca = L.popup({"maxWidth": "100%"});
+
+        
+            var html_2ed3d81575a055aa889ff13f97f31165 = $(`<div id="html_2ed3d81575a055aa889ff13f97f31165" style="width: 100.0%; height: 100.0%;"><b>Santarém</b> – <i>Ribatejo</i><br>Preço de venda: €2100–2600/m²<br>Terreno: €120–350/m² edificável<br>Construção: €2000–2400/m²</div>`)[0];
+            popup_96fa7753c7d214a8a8be1de5ccf85cca.setContent(html_2ed3d81575a055aa889ff13f97f31165);
+        
+
+        marker_982521efcc808ec208f10c0849a8cb10.bindPopup(popup_96fa7753c7d214a8a8be1de5ccf85cca)
+        ;
+
+        
+    
+    
+            marker_982521efcc808ec208f10c0849a8cb10.bindTooltip(
+                `<div>
+                     Santarém
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_15bba5c0b713800c5e2ad76546526b7d = L.marker(
+                [38.52, -8.89],
+                {}
+            ).addTo(map_ec00b3c55fe163d5e215ded6e6786720);
+        
+    
+            var icon_5a9c6f024d06eb6a177423a4c5548148 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "home", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_15bba5c0b713800c5e2ad76546526b7d.setIcon(icon_5a9c6f024d06eb6a177423a4c5548148);
+        
+    
+        var popup_c026237d452d36431ca55f0b7d4b4f77 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_fb61725c500725c41d750879634cce50 = $(`<div id="html_fb61725c500725c41d750879634cce50" style="width: 100.0%; height: 100.0%;"><b>Setúbal</b> – <i>Setúbal</i><br>Preço de venda: €3000–3600/m²<br>Terreno: €300–700/m² edificável<br>Construção: €2200–2600/m²</div>`)[0];
+            popup_c026237d452d36431ca55f0b7d4b4f77.setContent(html_fb61725c500725c41d750879634cce50);
+        
+
+        marker_15bba5c0b713800c5e2ad76546526b7d.bindPopup(popup_c026237d452d36431ca55f0b7d4b4f77)
+        ;
+
+        
+    
+    
+            marker_15bba5c0b713800c5e2ad76546526b7d.bindTooltip(
+                `<div>
+                     Setúbal
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
